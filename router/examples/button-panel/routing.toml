@@ -1,0 +1,10 @@
+# Seven-way header and six buttons, through-hole, on one copper layer.
+board = "button-panel.kicad_pcb"
+layer = "F.Cu"
+
+[rules]
+width = 0.6
+clearance = 0.25
+
+[search]
+seeds = 8

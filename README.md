@@ -87,4 +87,7 @@ kancil-meter-vdo-73230-e.kicad_sch  Schematic (blank)
 
 ## License
 
-[CERN Open Hardware Licence Version 2 — Strongly Reciprocal (CERN-OHL-S-2.0)](LICENSE)
+- The board, schematic, footprints and documentation are under the [CERN Open Hardware Licence Version 2 — Strongly Reciprocal (CERN-OHL-S-2.0)](LICENSE).
+- The software in `router/` is under the [MIT License](router/LICENSE).
+
+[REUSE.toml](REUSE.toml) records which licence applies to each path.

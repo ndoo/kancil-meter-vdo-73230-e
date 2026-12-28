@@ -1,0 +1,10 @@
+# FFC connector and six LEDs with a common anode, surface mount.
+board = "led-flex.kicad_pcb"
+layer = "F.Cu"
+
+[rules]
+width = 0.3
+clearance = 0.25
+
+[search]
+seeds = 8

@@ -1,0 +1,5 @@
+[flake8]
+max-line-length = 120
+extend-ignore = E702,E731,E741
+per-file-ignores =
+    router/tests/test_write.py:E101,W191
