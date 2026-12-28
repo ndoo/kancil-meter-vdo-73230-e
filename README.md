@@ -26,6 +26,8 @@ KiCad reverse-engineering project for the **VDO 73230E** dashboard meter flex PC
 
 ## Fabricated Board
 
+The photos show rev A (git tag `rev-a`), which was traced by hand over the scan. The files on this branch are rev B, which has a corrected outline, local footprints and newly routed tracks. Rev B has not been fabricated yet.
+
 ![Fabricated PCB front](photos/IMG_6910.png)
 
 ![Fabricated PCB close-up](photos/IMG_6914.png)
@@ -42,7 +44,9 @@ KiCad reverse-engineering project for the **VDO 73230E** dashboard meter flex PC
 - [x] Copper traces
 - [x] CHARGE lamp pad repair *(see Notes)*
 - [x] CHARGE lamp diode through-hole pads *(see Notes)*
-- [x] Fabrication
+- [x] Fabrication of rev A
+- [x] Rev B routing
+- [ ] Fabrication of rev B
 - [ ] Test fit
 - [ ] Electrical test
 - [ ] Functionality test
@@ -51,7 +55,42 @@ KiCad reverse-engineering project for the **VDO 73230E** dashboard meter flex PC
 
 ### Approach
 
-The schematic and footprints are generated from `tools/design.py`, which lists every component, its board position and the net on each pin. The nets come from the connectivity of the traced rev A copper and are named after the board's silkscreen labels. Footprints live in the project library `kancil-meter.pretty` and symbols in `kancil-meter.kicad_sym`, so the project opens without any external library; the schematic also carries copies of KiCad's stock `GND` and `PWR_FLAG` symbols, which `gen_sch.py` reads from the KiCad installation (override the path with `KICAD_POWER_LIB`). On the schematic, each connector fans out into one row per signal that runs to its lamp or terminal, IGN+ and GND use power symbols, and every other net carries a global label so that a later sheet, such as an expansion connector for an MCU, can tap the meter signals by name. To regenerate after editing `design.py`, run `tools/gen_lib.py .` and `tools/gen_sch.py .` with a Python that has the repository's dependencies, then `tools/build_board.py .` with KiCad's bundled Python. Silkscreen text sits on the silkscreen layer rather than on copper as on the original, which has no electrical consequence.
+The schematic and footprints are generated from `tools/design.py`, which lists every component, its board position and the net on each pin. The nets come from the connectivity of the traced rev A copper and are named after the board's silkscreen labels. Footprints live in the project library `kancil-meter.pretty` and symbols in `kancil-meter.kicad_sym`, so the project opens without any external library; the schematic also carries copies of KiCad's stock `GND` and `PWR_FLAG` symbols, which `gen_sch.py` reads from the KiCad installation (override the path with `KICAD_POWER_LIB`). On the schematic, each connector fans out into one row per signal that runs to its lamp or terminal, IGN+ and GND use power symbols, and every other net carries a global label so that a later sheet, such as an expansion connector for an MCU, can tap the meter signals by name. To regenerate after editing `design.py`, run `tools/gen_lib.py .` and `tools/gen_sch.py .` with a Python that has the packages in `tools/requirements.txt`, then `tools/build_board.py .` with KiCad's bundled Python. Silkscreen text sits on the silkscreen layer rather than on copper as on the original, which has no electrical consequence.
+
+### Routing
+
+Rev B connects the same pads as rev A, with new tracks. They are 2.0 mm wide and neck down in 0.1 mm steps only where a gap requires it, follow the holes and cutouts in smooth curves, and run side by side where they head the same way. The aim is the look of a hand-laid flex, without the sharp corners and abrupt width changes where bending could crack the copper.
+
+The tracks come from [flexroute](router/README.md), a router for single-layer KiCad boards that is part of this repository. It reads the placed board and the settings in [routing.toml](routing.toml) and writes the tracks, teardrops and fillets into the board file. The [routing rules](docs/routing-rules.md) say what a valid layout is, and the [method guide](router/docs/method.md) explains how the router finds one. To route the board again, close it in KiCad and run:
+
+```sh
+pip install ./router -r tools/requirements.txt
+flexroute build routing.toml
+python tools/check_circuits.py    # same connections as rev A
+```
+
+A full build takes about half an hour on a 10-core laptop. It replaces every track on the front copper layer, including tracks edited by hand.
+
+### Ordering
+
+These settings are for JLCPCB's flex service. The layout keeps to the limits on their [flex capabilities page](https://jlcpcb.com/capabilities/flex-pcb-capabilities) as read in December 2026.
+
+| Setting | Value |
+|---|---|
+| Base material | Flex, 25 µm dielectric |
+| Layers | 1 |
+| Thickness | 0.11 mm, the one-layer option with 1 oz (35 µm) copper |
+| Coverlay | 25 µm film with 25 µm adhesive |
+| Gold fingers, stiffener | none |
+
+Uploading the files sets the thickness to 0.07 mm, which has 0.5 oz copper, and choosing Flex sets two layers, so check both before ordering. Export only the front layers and one drill file, both from the drill origin that is set in the board file:
+
+```sh
+kicad-cli pcb export gerbers --layers F.Cu,F.Mask,F.SilkS,Edge.Cuts --use-drill-file-origin -o gerbers/ kancil-meter-vdo-73230-e.kicad_pcb
+kicad-cli pcb export drill --drill-origin plot --excellon-min-header -o gerbers/ kancil-meter-vdo-73230-e.kicad_pcb
+```
+
+With separate drill files and the page origin, JLCPCB's preview drew every hole about 3 mm off its ring, so check the preview after uploading. The order needs no remarks: the lamp and stud openings are drawn at the size of the copper, which leaves room for the 0.1 mm coverlay expansion on JLCPCB's page, and the diode is soldered on the front, so its holes work with or without plating. Pads stay 0.3 mm from laser cuts, because JLCPCB warns that pads within 0.2 mm can [carbonize and short](https://jlcpcb.com/help/article/fpc-design-clearance). They may trim 0.2 mm off the finger tips by default, which the finger length allows. Fold the connector edges to an inside radius of at least 0.7 mm, six times the thickness.
 
 ### Connectors
 
@@ -70,11 +109,11 @@ The footprint also carries the flex cutout. `tools/gen_lib.py` derives its width
 
 ### Mounting Holes
 
-H1–H12 grip the 4.0 mm housing posts by friction. Each is a 3.7 mm hole with six radial slits, 0.3 mm wide and 1.0 mm long, so that the petals between the slits bend up as the flex is pushed onto the post. The 4.0 mm post diameter is inferred from the fit of the rev A holes, so measure a post before ordering, and check that the fab accepts 0.3 mm slits.
+H1–H12 grip the 4.0 mm housing posts by friction. Each is a 3.7 mm hole with six radial slits, 0.3 mm wide and 1.0 mm long, so that the petals between the slits bend up as the flex is pushed onto the post. The 4.0 mm post diameter is inferred from the fit of the rev A holes, so measure a post before ordering. JLCPCB lists no minimum width for unplated slits; check this with other fabs.
 
 ### CHARGE Lamp
 
-One pad detached from the original board due to adhesive failure; its position is legible from the scan and should be straightforward to restore. Through-hole pads for a CHARGE lamp diode also need to be added.
+One pad had detached from the original board because its adhesive failed, so its position was taken from the scan. The board also has through-hole pads for the CHARGE lamp diode (D1).
 
 ## Ideas / Stretch Goals
 
@@ -95,12 +134,34 @@ references/
   vdo-73230-e-back.png              back scan, mirrored to the front view, same frame
   vdo-73230-e-pcb-preview.svg       KiCad PCB editor export
 
-tools/
-  scan_fit.py    fit board holes to the raw scan pages, report residuals, rectify
-  edge_check.py  compare Edge.Cuts with the scan edge on both pages
-  make_refs.py   write the board-aligned reference images and embed them
-  sexp.py, geom.py  KiCad s-expression and geometry helpers
+docs/
+  meter-signals.md    what each connector signal does, from the service manual
+  routing-rules.md    what a valid track layout is
 
+router/               flexroute, a router for single-layer boards, with its own README,
+                      examples and tests
+routing.toml          routing settings for this board
+
+tools/
+  design.py           components, positions and nets
+  gen_lib.py          write the symbols and footprints
+  gen_sch.py          write the schematic
+  build_board.py      place the footprints on the board
+  check_circuits.py   compare the board's connections with rev A
+  board_diff.py       picture of the copper that differs between two boards
+  scan_fit.py         fit board holes to the raw scan pages, report residuals, rectify
+  edge_check.py       compare Edge.Cuts with the scan edge on both pages
+  make_refs.py        write the board-aligned reference images and embed them
+  overlay.py          draw board layers over the rectified scan
+  netextract.py       list the copper islands of a board drawn as graphics
+  requirements.txt    Python packages these scripts use
+  sexp.py, geom.py    KiCad s-expression and geometry helpers
+  tests/              tests of these scripts (python -m pytest tools/tests)
+
+.github/workflows/    runs the tests, the linter and the licence check
+
+kancil-meter.pretty/                project footprints
+kancil-meter.kicad_sym              project symbols
 kancil-meter-vdo-73230-e.kicad_pro  KiCad project file
 kancil-meter-vdo-73230-e.kicad_pcb  PCB layout
 kancil-meter-vdo-73230-e.kicad_sch  Schematic (generated by tools/gen_sch.py)

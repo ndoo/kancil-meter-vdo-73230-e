@@ -1,0 +1,38 @@
+# Routing parameters for the VDO 73230E flex. Lengths are in millimetres.
+# The reasons for these values are in docs/routing-rules.md.
+board = "kancil-meter-vdo-73230-e.kicad_pcb"
+layer = "F.Cu"
+
+[parts]
+edge_connectors = ["EdgeConn_*"]
+cutouts = ["BulbMount_*"]
+
+[parts.holes]                       # routed around as a plain hole of this diameter
+"MountingHole_Post4.0mm_Petal6" = 4.0
+
+[rules]
+width = 2.0
+neck_floor = 1.0
+width_min = 0.7
+width_step = 0.1
+clearance = 0.3
+clearance_reduced = 0.2
+pad_clearance_reduced = 0.25
+relief_clearance = 2.0
+relief_radius = 1.0
+neck_gap = 10.0
+neck_group_gap = 1.0
+bend_radius = 20.0
+exit_lead = 1.0
+exit_radius = 2.0
+bundle_reach = 4.0
+bundle_min = 10.0
+bundle_angle = 30.0
+bundle_weight = 0.33
+turn_weight = 9.0
+teardrop_length = 3.0
+fillet_max = 3.0
+fillet_min = 0.5
+
+[nets.COIL_NEG]                     # ignition coil: spikes of typically 200-400 V
+clearance = 1.0
