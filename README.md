@@ -22,7 +22,7 @@ KiCad reverse-engineering project for the **VDO 73230E** dashboard meter flex PC
 
 ![PCB Preview](references/vdo-73230-e-pcb-preview.svg)
 
-![Front (deskewed)](references/vdo-73230-e-front-deskew.png)
+![Front scan, board-aligned](references/vdo-73230-e-front.png)
 
 ## Fabricated Board
 
@@ -75,10 +75,16 @@ One pad detached from the original board due to adhesive failure; its position i
 
 ```
 references/
-  vdo-73230-e-pcb-scan-600dpi.pdf   600 DPI flatbed scan of both sides
-  vdo-73230-e-front-deskew.png      deskewed front (alpha-masked)
-  vdo-73230-e-back-deskew.png       deskewed back (alpha-masked)
+  vdo-73230-e-pcb-scan-600dpi.pdf   flatbed scan of both sides (300 ppi JPEG pages)
+  vdo-73230-e-front.png             front scan in board coordinates, 300 ppi, outline-masked
+  vdo-73230-e-back.png              back scan, mirrored to the front view, same frame
   vdo-73230-e-pcb-preview.svg       KiCad PCB editor export
+
+tools/
+  scan_fit.py    fit board holes to the raw scan pages, report residuals, rectify
+  edge_check.py  compare Edge.Cuts with the scan edge on both pages
+  make_refs.py   write the board-aligned reference images and embed them
+  sexp.py, geom.py  KiCad s-expression and geometry helpers
 
 kancil-meter-vdo-73230-e.kicad_pro  KiCad project file
 kancil-meter-vdo-73230-e.kicad_pcb  PCB layout
@@ -88,6 +94,6 @@ kancil-meter-vdo-73230-e.kicad_sch  Schematic (blank)
 ## License
 
 - The board, schematic, footprints and documentation are under the [CERN Open Hardware Licence Version 2 — Strongly Reciprocal (CERN-OHL-S-2.0)](LICENSE).
-- The software in `router/` is under the [MIT License](router/LICENSE).
+- The software in `router/` and `tools/` is under the [MIT License](router/LICENSE).
 
 [REUSE.toml](REUSE.toml) records which licence applies to each path.
