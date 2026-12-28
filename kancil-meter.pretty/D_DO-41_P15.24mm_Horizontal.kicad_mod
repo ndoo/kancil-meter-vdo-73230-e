@@ -1,0 +1,198 @@
+(footprint "D_DO-41_P15.24mm_Horizontal"
+	(version 20260206)
+	(generator "kancil-tools")
+	(layer "F.Cu")
+	(descr "Diode, DO-41 axial, 15.24 mm lead pitch; two 2 mm tracks pass between the leads under the body (1N4004-1N4007)")
+	(tags "diode DO-41 axial")
+	(property "Reference" "REF**"
+		(at 0 -2.6 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "079537c1-0eb0-5d29-afbc-91ba1d93d67d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "D_DO-41_P15.24mm_Horizontal"
+		(at 0 2.6 0)
+		(layer "F.Fab")
+		(uuid "9ad3bfe9-2417-588e-bd14-9d233d2b5338")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "208e58e0-cfc1-5b00-9d21-b9356bfd4994")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Diode, DO-41 axial, 15.24 mm lead pitch; two 2 mm tracks pass between the leads under the body (1N4004-1N4007)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "34d16b13-1d48-5f16-854a-36aff9b5de99")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.2 2.2)
+		(drill 1.1)
+		(layers "*.Cu" "F.Mask")
+		(remove_unused_layers no)
+		(uuid "482af0c3-e92e-5abb-9968-cf6ff5f1b1e7")
+	)
+	(pad "2" thru_hole circle
+		(at 15.24 0)
+		(size 2.2 2.2)
+		(drill 1.1)
+		(layers "*.Cu" "F.Mask")
+		(remove_unused_layers no)
+		(uuid "ef6a5cda-0c11-56fa-910f-adf7b64d93eb")
+	)
+	(fp_line
+		(start 5.02 -1.45)
+		(end 10.22 -1.45)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "660e723c-cb69-5289-8a5f-bb30ac3d3918")
+	)
+	(fp_line
+		(start 5.02 1.45)
+		(end 10.22 1.45)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d05525da-2815-5143-ba45-87247f640caf")
+	)
+	(fp_line
+		(start 5.02 -1.45)
+		(end 5.02 1.45)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9bde6d72-e6c6-5a9a-a30c-dc37f0e01662")
+	)
+	(fp_line
+		(start 10.22 -1.45)
+		(end 10.22 1.45)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "79c876df-64af-56be-a5b3-a64da7cae300")
+	)
+	(fp_line
+		(start 5.77 -1.45)
+		(end 5.77 1.45)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4fde0088-79f3-5c5f-978e-1bf1f5eab54e")
+	)
+	(fp_text user "K"
+		(at -2 0 0)
+		(layer "F.SilkS")
+		(uuid "df90e9ed-561f-50cc-9c8f-a86e702da9e6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start 5.02 -1.35)
+		(end 10.22 1.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "69b5ac6d-d789-54ba-956b-95a746c19ac6")
+	)
+	(fp_line
+		(start 5.77 -1.35)
+		(end 5.77 1.35)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "183cf57c-700d-5534-bf00-2c290f7ba325")
+	)
+	(fp_line
+		(start 0 0)
+		(end 5.02 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "35827493-a8a0-5b48-9c28-9065817ccdf4")
+	)
+	(fp_line
+		(start 10.22 0)
+		(end 15.24 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5fc92673-4b44-5ee0-a8cc-33fc8bbea236")
+	)
+	(fp_rect
+		(start -1.35 -1.85)
+		(end 16.59 1.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c29a5e8a-621f-5c1d-8401-c6ad7f030917")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "52cd1320-1cd7-5a76-bd31-fa6190b88625")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
