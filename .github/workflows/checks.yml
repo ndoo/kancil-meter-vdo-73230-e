@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: "3.14"
       - run: pip install flake8==7.3.0
-      - run: flake8 router
+      - run: flake8 router tools
 
   router-tests:
     runs-on: ubuntu-24.04
