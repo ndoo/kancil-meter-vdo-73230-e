@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flexroute"
+version = "0.1.0"
+description = "Autorouter for single-layer KiCad boards, with curved, bundled tracks"
+keywords = ["kicad", "pcb", "autorouter", "flex", "fpc", "single-layer"]
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=2", "scipy>=1.15", "shapely>=2.1", "numba>=0.61"]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1", "flake8==7.3.0"]
+
+[project.scripts]
+flexroute = "flexroute.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

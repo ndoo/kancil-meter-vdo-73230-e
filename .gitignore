@@ -44,3 +44,14 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# Python bytecode
+__pycache__/
+
+# Router stage results
+routing/
+
+# Python packaging and test leftovers
+*.egg-info/
+build/
+.pytest_cache/
