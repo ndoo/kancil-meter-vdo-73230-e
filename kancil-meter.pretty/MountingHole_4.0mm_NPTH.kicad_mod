@@ -1,0 +1,98 @@
+(footprint "MountingHole_4.0mm_NPTH"
+	(version 20260206)
+	(generator "kancil-tools")
+	(layer "F.Cu")
+	(descr "Mounting/locating hole, 4.0 mm, non-plated")
+	(tags "mounting hole")
+	(property "Reference" "REF**"
+		(at 0 -3.5 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f7af3aad-9f3f-5bc6-9677-81f137c4e8a9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MountingHole_4.0mm_NPTH"
+		(at 0 3.5 0)
+		(layer "F.Fab")
+		(uuid "f8b53bd5-381e-5453-80ed-d5c8e9dda998")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "34912d77-4572-5705-a7b9-85986ae9bc4c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Mounting/locating hole, 4.0 mm, non-plated"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56b71557-c3e8-591f-93a0-5e58a15b396d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "40d81095-5056-5580-b2fe-78dba4ec2613")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2.5 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e99a1646-21bc-58d0-aa0c-93abf3663599")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5baa8cec-19ed-5ae8-848d-df4b30cb678f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d3be66a0-375f-5dcc-926d-db60a0f6c455")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

@@ -3,12 +3,6575 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "0238a120-8d29-49af-98c0-1a44134f9534")
-	(paper "A4")
-	(lib_symbols)
-	(sheet_instances
-		(path "/"
-			(page "1")
+	(paper "A3")
+	(title_block
+		(title "VDO 73230E meter flex (Perodua Kancil)")
+		(rev "B")
+		(company "")
+		(comment 1 "Nets from the traced rev A copper; lamp pin 1 is positive")
+	)
+	(lib_symbols
+		(symbol "kancil-meter:Conn_FPC_A"
+			(pin_names (offset 1.016))
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Connector A"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "kancil-meter:EdgeConn_FPC_16P_P3.0mm_A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Cluster connector A, 16 flex edge contacts, 3.0 mm pitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector flex edge"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_FPC_A_0_1"
+				(rectangle
+					(start -5.08 21.59)
+					(end 5.08 -21.59)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill (type background))
+				)
+			)
+			(symbol "Conn_FPC_A_1_1"
+				(pin passive line (at 7.62 19.05 180) (length 2.54) (name "A1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 16.51 180) (length 2.54) (name "A2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 13.97 180) (length 2.54) (name "A3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 11.43 180) (length 2.54) (name "A4" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 8.89 180) (length 2.54) (name "A5" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 6.35 180) (length 2.54) (name "A6" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 3.81 180) (length 2.54) (name "A7" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 1.27 180) (length 2.54) (name "A8" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 -1.27 180) (length 2.54) (name "A9" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 -3.81 180) (length 2.54) (name "A10" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 -6.35 180) (length 2.54) (name "A11" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 -8.89 180) (length 2.54) (name "A12" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 -11.43 180) (length 2.54) (name "A13" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 -13.97 180) (length 2.54) (name "A14" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 -16.51 180) (length 2.54) (name "A15" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 -19.05 180) (length 2.54) (name "A16" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27)))))
+			)
+			(embedded_fonts no)
 		)
+		(symbol "kancil-meter:Conn_FPC_B"
+			(pin_names (offset 1.016))
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Connector B"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "kancil-meter:EdgeConn_FPC_10P_P3.0mm_B"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Cluster connector B, 10 flex edge contacts, 3.0 mm pitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector flex edge"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_FPC_B_0_1"
+				(rectangle
+					(start -5.08 13.97)
+					(end 5.08 -13.97)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill (type background))
+				)
+			)
+			(symbol "Conn_FPC_B_1_1"
+				(pin passive line (at 7.62 11.43 180) (length 2.54) (name "B1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 8.89 180) (length 2.54) (name "B2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 6.35 180) (length 2.54) (name "B3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 3.81 180) (length 2.54) (name "B4" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 1.27 180) (length 2.54) (name "B5" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 -1.27 180) (length 2.54) (name "B6" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 -3.81 180) (length 2.54) (name "B7" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 -6.35 180) (length 2.54) (name "B8" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 -8.89 180) (length 2.54) (name "B9" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 7.62 -11.43 180) (length 2.54) (name "B10" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))
+			)
+			(embedded_fonts no)
+		)
+		(symbol "kancil-meter:Terminal_Tach"
+			(pin_names (offset 1.016))
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Tachometer"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "kancil-meter:Terminal_Tach_3x_D4.5mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Tachometer stud terminals: GND, IGN-, IGN+"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "tachometer terminal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Terminal_Tach_0_1"
+				(rectangle
+					(start -7.62 3.81)
+					(end 7.62 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill (type background))
+				)
+			)
+			(symbol "Terminal_Tach_1_1"
+				(pin passive line (at -10.16 1.27 0) (length 2.54) (name "IGN-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 10.16 1.27 180) (length 2.54) (name "IGN+" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 10.16 -1.27 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			)
+			(embedded_fonts no)
+		)
+		(symbol "kancil-meter:Terminal_Gauge"
+			(pin_names (offset 1.016))
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Gauge"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "kancil-meter:Terminal_Gauge_3x_D3.0mm_P10.0mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Gauge stud terminals: IGN+, GND, sender"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "gauge terminal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Terminal_Gauge_0_1"
+				(rectangle
+					(start -7.62 3.81)
+					(end 7.62 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill (type background))
+				)
+			)
+			(symbol "Terminal_Gauge_1_1"
+				(pin passive line (at -10.16 1.27 0) (length 2.54) (name "SENDER" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at -10.16 -1.27 0) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 10.16 1.27 180) (length 2.54) (name "IGN+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			)
+			(embedded_fonts no)
+		)
+		(symbol "kancil-meter:Terminal_Speed"
+			(pin_names (offset 1.016))
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Speedometer"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "kancil-meter:Terminal_Speed_2x_D3.0mm_P17.0mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Speedometer terminals"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "speedometer terminal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Terminal_Speed_0_1"
+				(rectangle
+					(start -5.08 3.81)
+					(end 5.08 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill (type background))
+				)
+			)
+			(symbol "Terminal_Speed_1_1"
+				(pin passive line (at -7.62 1.27 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at -7.62 -1.27 0) (length 2.54) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			)
+			(embedded_fonts no)
+		)
+		(symbol "kancil-meter:IGN+"
+			(power global)
+			(pin_numbers (hide yes))
+			(pin_names (offset 0) (hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "IGN+"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"IGN+\", ignition-switched battery supply"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "IGN+_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill (type none))
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill (type none))
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill (type none))
+				)
+			)
+			(symbol "IGN+_1_1"
+				(pin power_in line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers (hide yes))
+			(pin_names (offset 0) (hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill (type none))
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line (at 0 0 270) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			)
+			(embedded_fonts no)
+		)
+		(symbol "kancil-meter:Lamp"
+			(pin_numbers (hide yes))
+			(pin_names (offset 1.016) (hide yes))
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "LA"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Lamp"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "lamp bulb polarized"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Lamp_0_1"
+				(circle
+					(center 0 0)
+					(radius 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill (type none))
+				)
+				(polyline
+					(pts
+						(xy -1.778 1.778) (xy 1.778 -1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill (type none))
+				)
+				(polyline
+					(pts
+						(xy -1.778 -1.778) (xy 1.778 1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill (type none))
+				)
+				(polyline
+					(pts
+						(xy -3.556 0.762) (xy -3.556 2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill (type none))
+				)
+				(polyline
+					(pts
+						(xy -4.318 1.524) (xy -2.794 1.524)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill (type none))
+				)
+				(polyline
+					(pts
+						(xy 2.794 1.524) (xy 4.318 1.524)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill (type none))
+				)
+			)
+			(symbol "Lamp_1_1"
+				(pin passive line (at -5.08 0 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 5.08 0 180) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			)
+			(embedded_fonts no)
+		)
+		(symbol "kancil-meter:D_Axial"
+			(pin_numbers (hide yes))
+			(pin_names (offset 1.016) (hide yes))
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1N4007"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "kancil-meter:D_DO-41_P15.24mm_Horizontal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Rectifier diode, DO-41 axial (1N4004-1N4007)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode rectifier"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Axial_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill (type none))
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill (type none))
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill (type none))
+				)
+			)
+			(symbol "D_Axial_1_1"
+				(pin passive line (at -3.81 0 0) (length 2.54) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 3.81 0 180) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers (hide yes))
+			(pin_names (offset 0) (hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill (type none))
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "kancil-meter:MountingHole"
+			(pin_names (offset 1.016))
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 2.54 0.635 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 2.54 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "kancil-meter:MountingHole_Post4.0mm_Petal6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting or locating hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill (type none))
+				)
+			)
+			(symbol "MountingHole_1_1")
+			(embedded_fonts no)
+		)
+	)
+	(no_connect
+		(at 43.18 40.64)
+		(uuid "96363874-aca3-51e4-bbbd-e00bb7eb32c9")
+	)
+	(no_connect
+		(at 43.18 43.18)
+		(uuid "3be66108-b99a-52c7-af8c-53cdcfdaefe0")
+	)
+	(no_connect
+		(at 43.18 50.8)
+		(uuid "ec93ff41-27c1-55af-a62d-d82bed68af47")
+	)
+	(no_connect
+		(at 43.18 55.88)
+		(uuid "3174e60b-07fa-5411-841f-2a43b9fba824")
+	)
+	(no_connect
+		(at 43.18 60.96)
+		(uuid "1e464815-56f5-5478-87b7-cae9b5ba3965")
+	)
+	(no_connect
+		(at 43.18 66.04)
+		(uuid "cc574878-e9fb-5f6b-92e9-e51986546836")
+	)
+	(no_connect
+		(at 43.18 172.72)
+		(uuid "efa64f8d-13b3-5b5e-89a1-887eb227d59c")
+	)
+	(no_connect
+		(at 43.18 182.88)
+		(uuid "0968fb54-5259-5709-bdde-1292909259ac")
+	)
+	(wire
+		(pts
+			(xy 205.74 111.76) (xy 208.28 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bd1ffb7-07d9-5a00-9944-d01d52c4d769")
+	)
+	(wire
+		(pts
+			(xy 208.28 111.76) (xy 208.28 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13c0fc5b-da9f-582c-af5d-572f025764e3")
+	)
+	(wire
+		(pts
+			(xy 205.74 114.3) (xy 208.28 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b89f21b9-1b91-5cff-991b-9d0ede7ada2c")
+	)
+	(wire
+		(pts
+			(xy 208.28 114.3) (xy 208.28 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9aa84be-98dd-5064-ba72-5b6836380d74")
+	)
+	(wire
+		(pts
+			(xy 205.74 132.08) (xy 208.28 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ac9a288-5884-5c83-b02b-3225d037c7f1")
+	)
+	(wire
+		(pts
+			(xy 208.28 132.08) (xy 208.28 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b71939af-e361-5d9a-99ee-b357633e5899")
+	)
+	(wire
+		(pts
+			(xy 205.74 162.56) (xy 208.28 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad2d26b1-7a4c-5721-9865-442609fdb300")
+	)
+	(wire
+		(pts
+			(xy 208.28 162.56) (xy 208.28 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1545662-2a55-55d4-80e4-b639ccb623f3")
+	)
+	(wire
+		(pts
+			(xy 43.18 30.48) (xy 73.66 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1976606-b3cc-58d1-96e8-a245f47c34ac")
+	)
+	(wire
+		(pts
+			(xy 73.66 30.48) (xy 81.28 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "008d1e31-a629-54a0-99ed-8e8324f71bb4")
+	)
+	(junction
+		(at 81.28 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e981d79-8c4c-5ae1-9ae6-7b2e3fa5041a")
+	)
+	(wire
+		(pts
+			(xy 81.28 30.48) (xy 81.28 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d023bbd7-a8b5-5327-b58b-d553400425c3")
+	)
+	(wire
+		(pts
+			(xy 81.28 33.02) (xy 83.82 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20bd29be-5281-58e2-80b9-be01ea85108a")
+	)
+	(global_label "TURN_R"
+		(shape input)
+		(at 83.82 33.02 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8a880c31-501c-5957-b62e-872111fd2181")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 33.02) (xy 71.12 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48586a28-ba3e-5716-9b3d-4be7c78c9615")
+	)
+	(wire
+		(pts
+			(xy 71.12 33.02) (xy 71.12 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4cd742-43a1-5dee-9497-58cdcbda4256")
+	)
+	(wire
+		(pts
+			(xy 71.12 40.64) (xy 81.28 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1db0eaf5-bea6-5639-a7e7-6303ee98e891")
+	)
+	(junction
+		(at 81.28 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd24f66f-e718-59e5-9394-800d4e218483")
+	)
+	(wire
+		(pts
+			(xy 81.28 40.64) (xy 81.28 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d83feac-6da7-5ccc-aa2a-ee1025bfe749")
+	)
+	(wire
+		(pts
+			(xy 81.28 43.18) (xy 83.82 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aba08dfa-8063-54d1-a91d-0423b7948921")
+	)
+	(global_label "HI_BEAM"
+		(shape input)
+		(at 83.82 43.18 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "66f2f334-60db-529d-bafc-50b7eea56c3b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 35.56) (xy 68.58 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "019cddad-6821-50bc-a871-b337968b5b16")
+	)
+	(wire
+		(pts
+			(xy 68.58 35.56) (xy 68.58 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dee096b4-5de3-5cb3-8471-b23df6440382")
+	)
+	(wire
+		(pts
+			(xy 68.58 50.8) (xy 81.28 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ac4dfcd-7ab2-5dc0-8547-f52e1b5bf463")
+	)
+	(junction
+		(at 81.28 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c4f92dc-0c02-53c9-bc40-3b96858b0bc9")
+	)
+	(wire
+		(pts
+			(xy 81.28 50.8) (xy 81.28 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f9c5444-6801-5c6b-a8f5-e76ac3f79ba1")
+	)
+	(wire
+		(pts
+			(xy 81.28 53.34) (xy 83.82 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f054f332-1ca6-5acb-bd9b-b4f40e530a2b")
+	)
+	(global_label "TURN_L"
+		(shape input)
+		(at 83.82 53.34 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "44192464-b091-5854-92ef-276ae59ca4d6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 38.1) (xy 66.04 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76fb23b7-cc90-5fb9-83cd-a83902adf067")
+	)
+	(wire
+		(pts
+			(xy 66.04 38.1) (xy 66.04 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1fb49ae-f289-54c1-97b6-b89c0c9e059c")
+	)
+	(wire
+		(pts
+			(xy 66.04 60.96) (xy 81.28 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2123c29-3968-56cf-bfca-b89c54fa5067")
+	)
+	(junction
+		(at 81.28 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f60d0ca2-3553-5d7f-b7cb-5d77d05f1e97")
+	)
+	(wire
+		(pts
+			(xy 81.28 60.96) (xy 81.28 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0a8e5a8-6344-56cb-88cb-87f0df03c897")
+	)
+	(wire
+		(pts
+			(xy 81.28 63.5) (xy 83.82 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da906bcd-aca3-5cca-9bc1-cbb5d5091d48")
+	)
+	(global_label "ILL"
+		(shape input)
+		(at 83.82 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "06d86807-e6b7-52b5-a0a5-b5f011db4482")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 48.26) (xy 63.5 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60f48bb8-9510-5991-89c4-6bbd0ee37004")
+	)
+	(wire
+		(pts
+			(xy 63.5 48.26) (xy 63.5 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7e32c36-435c-5df1-9b7f-0dfbc7bc73ce")
+	)
+	(wire
+		(pts
+			(xy 63.5 111.76) (xy 81.28 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f711ce56-4452-5fcd-b8e1-cf8e69c3c5ba")
+	)
+	(junction
+		(at 81.28 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6faf93e-bf65-5d16-9645-57bb98e34156")
+	)
+	(wire
+		(pts
+			(xy 81.28 111.76) (xy 81.28 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff4ad87e-c6e1-5ec4-8be4-aa13bb333ce1")
+	)
+	(wire
+		(pts
+			(xy 81.28 114.3) (xy 83.82 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d30c882-96a1-58c0-a282-c4aaaa2b9674")
+	)
+	(global_label "COIL_NEG"
+		(shape input)
+		(at 83.82 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "96cb3720-fdb1-5222-af78-4a5177adc46a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 53.34) (xy 60.96 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55aea41c-0336-5924-a673-45c8d9ec3649")
+	)
+	(wire
+		(pts
+			(xy 60.96 53.34) (xy 60.96 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83e6bf79-2845-5e61-8368-c7cbffe40365")
+	)
+	(wire
+		(pts
+			(xy 60.96 121.92) (xy 81.28 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b99b018-ff9b-5569-af66-536a8fba9f78")
+	)
+	(junction
+		(at 81.28 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ff9764b-05da-5721-89d2-5a66330ffe53")
+	)
+	(wire
+		(pts
+			(xy 81.28 121.92) (xy 81.28 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e75af606-78e0-5e6e-bb7d-b296408557f2")
+	)
+	(wire
+		(pts
+			(xy 81.28 124.46) (xy 83.82 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbe15480-bfed-5afd-ba72-dfaae202dd41")
+	)
+	(global_label "OIL_SW"
+		(shape input)
+		(at 83.82 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0336736f-feb5-5d5e-9a7b-3766ffc2c6bf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 58.42) (xy 58.42 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "948e9f88-2148-5fc6-b985-1f809f45458b")
+	)
+	(wire
+		(pts
+			(xy 58.42 58.42) (xy 58.42 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "840c78b6-2624-5c70-b7d6-3889d16dfffa")
+	)
+	(wire
+		(pts
+			(xy 58.42 132.08) (xy 81.28 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8af90fa-225a-54b9-8ac6-a65c4d18985d")
+	)
+	(junction
+		(at 81.28 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f575a3b-e120-50b5-aa97-5ad0bad4af5a")
+	)
+	(wire
+		(pts
+			(xy 81.28 132.08) (xy 81.28 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9fbb7c2-d9b6-506a-805e-3b75d82afa64")
+	)
+	(wire
+		(pts
+			(xy 81.28 134.62) (xy 83.82 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b1ad192-bab5-5785-844f-7aab930bf813")
+	)
+	(global_label "FUEL_SENDER"
+		(shape passive)
+		(at 83.82 134.62 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cf3483b2-526a-57dc-be95-b1ecdf8978bf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 63.5) (xy 55.88 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40c7fca9-15f2-54d6-a744-0fe42bbf4bbb")
+	)
+	(wire
+		(pts
+			(xy 55.88 63.5) (xy 55.88 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b47b76e4-2c59-5c37-8678-c6f3b3521219")
+	)
+	(wire
+		(pts
+			(xy 55.88 142.24) (xy 81.28 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b96dcdf-b20f-5ae3-98a9-408c12c293e7")
+	)
+	(junction
+		(at 81.28 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7a1d9ad-051c-5638-b242-f9ccaa7513d0")
+	)
+	(wire
+		(pts
+			(xy 81.28 142.24) (xy 81.28 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26c75b11-da2d-5b15-a7c4-a8759c928e02")
+	)
+	(wire
+		(pts
+			(xy 81.28 144.78) (xy 83.82 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84db9a89-e6b4-553a-99de-04afcc6f2277")
+	)
+	(global_label "GAUGE_GND"
+		(shape passive)
+		(at 83.82 144.78 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "01e97b7d-bd49-5570-90a9-33ebe3962413")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 68.58) (xy 53.34 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0a942a9-7906-5197-b800-faa7bd2d3ac4")
+	)
+	(wire
+		(pts
+			(xy 53.34 68.58) (xy 53.34 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b005ee5-9bfc-5386-9ee2-b1a5f4a7ae58")
+	)
+	(wire
+		(pts
+			(xy 53.34 152.4) (xy 81.28 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b4624c9-71b2-5d37-a132-78347d17773d")
+	)
+	(junction
+		(at 81.28 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f553d8e1-7206-5b6c-bd79-97c8f37c1476")
+	)
+	(wire
+		(pts
+			(xy 81.28 152.4) (xy 81.28 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df022bb2-40db-53d6-93a1-442017030e0e")
+	)
+	(wire
+		(pts
+			(xy 81.28 154.94) (xy 83.82 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "375f06b6-62b6-58a7-ba60-791e2dd5aaf1")
+	)
+	(global_label "ALT_L"
+		(shape input)
+		(at 83.82 154.94 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0d139a97-e651-5aed-b4c6-ebe3dae22087")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 162.56) (xy 68.58 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48729a41-2af0-57e7-a390-250951099f0f")
+	)
+	(wire
+		(pts
+			(xy 68.58 162.56) (xy 81.28 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b00e5643-05ff-5b53-8047-7a493313501e")
+	)
+	(junction
+		(at 81.28 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aebd8597-8f96-5083-9422-4f278e7827cf")
+	)
+	(wire
+		(pts
+			(xy 81.28 162.56) (xy 81.28 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a386f0b0-cabe-5e69-b07a-681cb154bda0")
+	)
+	(wire
+		(pts
+			(xy 81.28 165.1) (xy 83.82 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "467c1033-f97b-5660-a598-a11a687ffa3b")
+	)
+	(global_label "TEMP_SENDER"
+		(shape passive)
+		(at 83.82 165.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a5c07a48-63dd-5407-af98-06ff55b15909")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 165.1) (xy 66.04 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb08e86b-688d-52e2-adaf-6f1491c63bf9")
+	)
+	(wire
+		(pts
+			(xy 66.04 165.1) (xy 66.04 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a76d7c3-e8ab-5620-a10f-8189cbae4585")
+	)
+	(wire
+		(pts
+			(xy 66.04 172.72) (xy 81.28 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "447759b7-6e53-5062-bb2c-00b01586e056")
+	)
+	(junction
+		(at 81.28 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7b4ac61-933e-5e4d-ba2b-6f81d1867269")
+	)
+	(wire
+		(pts
+			(xy 81.28 172.72) (xy 81.28 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bb4d992-1b05-5133-8931-d62001139201")
+	)
+	(wire
+		(pts
+			(xy 81.28 175.26) (xy 83.82 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48000e48-2354-57e7-b3c2-072f52f82603")
+	)
+	(global_label "BRAKE_SW"
+		(shape input)
+		(at 83.82 175.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "94a8a6a7-b342-5120-9a90-5d58d13bcaf8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 167.64) (xy 63.5 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b2b8bc6-0eec-5ee3-9033-455b5b94c401")
+	)
+	(wire
+		(pts
+			(xy 63.5 167.64) (xy 63.5 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d1a057c-f9a1-5e15-96f5-cdd4bfc25b82")
+	)
+	(wire
+		(pts
+			(xy 63.5 182.88) (xy 81.28 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea9b51f5-263c-57da-bca6-30e5706daa75")
+	)
+	(junction
+		(at 81.28 182.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f2985678-0dcf-5fe5-bb1f-13f8c35b28d0")
+	)
+	(wire
+		(pts
+			(xy 81.28 182.88) (xy 81.28 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f188a5b7-7cfc-5691-951a-3c0273b2cc2b")
+	)
+	(wire
+		(pts
+			(xy 81.28 185.42) (xy 83.82 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caec09d0-77c3-5e8d-805a-9a43eee2a308")
+	)
+	(global_label "DOOR_1"
+		(shape input)
+		(at 83.82 185.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "54bf1eaf-6b95-571c-847c-c1868139e572")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 170.18) (xy 60.96 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f317b6b-0da9-5def-98e7-779f5aa9e141")
+	)
+	(wire
+		(pts
+			(xy 60.96 170.18) (xy 60.96 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c2db847-4373-5c72-b3b7-06342d6b85a2")
+	)
+	(wire
+		(pts
+			(xy 60.96 193.04) (xy 81.28 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f18ed86-77a5-584f-bb24-4937cd9d5c36")
+	)
+	(junction
+		(at 81.28 193.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09cf8b3a-48f5-54c6-a01f-53e45024305f")
+	)
+	(wire
+		(pts
+			(xy 81.28 193.04) (xy 81.28 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5c382a3-5cd9-544b-ae0b-9ec8b7affbe5")
+	)
+	(wire
+		(pts
+			(xy 81.28 195.58) (xy 83.82 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9cbd553-3ce3-5df4-afbf-c4b2430f70ff")
+	)
+	(global_label "DOOR_2"
+		(shape input)
+		(at 83.82 195.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "34590d81-f2cf-519d-9f03-55b30e63a482")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 175.26) (xy 58.42 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcdbe941-d1cc-5c54-8afd-5c97b2e2cc8c")
+	)
+	(wire
+		(pts
+			(xy 58.42 175.26) (xy 58.42 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a437e0d-bbb8-536f-adda-3e0ee32c1d9b")
+	)
+	(wire
+		(pts
+			(xy 58.42 203.2) (xy 81.28 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94dc3fe8-4e85-53b8-99ae-f83d3f86a17f")
+	)
+	(junction
+		(at 81.28 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7c100e3-1b91-597c-a0b7-91330ffc5161")
+	)
+	(wire
+		(pts
+			(xy 81.28 203.2) (xy 81.28 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2079df9f-c13e-569d-8410-69ac5eaf75cc")
+	)
+	(wire
+		(pts
+			(xy 81.28 205.74) (xy 83.82 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc72419e-e28e-5938-b8ea-327cafcf93e6")
+	)
+	(global_label "SPEED_1"
+		(shape passive)
+		(at 83.82 205.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "574343bf-10f1-50d5-b8c6-71d2884f00da")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 177.8) (xy 55.88 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1a8339c-1a1d-512f-a513-ed99513e40d3")
+	)
+	(wire
+		(pts
+			(xy 55.88 177.8) (xy 55.88 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1fe46cb-8398-57c0-b4fe-c02dd1d4813e")
+	)
+	(wire
+		(pts
+			(xy 55.88 213.36) (xy 81.28 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ccc8d67-fd5d-5922-9f1e-6c2684ae1ad3")
+	)
+	(junction
+		(at 81.28 213.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2d515d3-e7fe-5e71-89ca-1e44470d351c")
+	)
+	(wire
+		(pts
+			(xy 81.28 213.36) (xy 81.28 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33fdb1f4-729a-511f-afc4-05bfc2b5f2a6")
+	)
+	(wire
+		(pts
+			(xy 81.28 215.9) (xy 83.82 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2968119f-d947-5cda-a06a-d895da87253e")
+	)
+	(global_label "SPEED_2"
+		(shape passive)
+		(at 83.82 215.9 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a6b0c72c-83f5-5bf9-a414-f92b3bbda22d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 180.34) (xy 53.34 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b60e96e3-f52e-5fb3-ba9e-534e5dd28e75")
+	)
+	(wire
+		(pts
+			(xy 53.34 180.34) (xy 53.34 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b846526-d226-56fd-ad44-3f614ede61df")
+	)
+	(wire
+		(pts
+			(xy 53.34 223.52) (xy 81.28 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc89c0ee-4ecc-5fac-9808-2335a03095f4")
+	)
+	(junction
+		(at 81.28 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "612d8d76-bc48-5276-a826-97f9e0074fbf")
+	)
+	(wire
+		(pts
+			(xy 81.28 223.52) (xy 81.28 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e403d050-acc3-595a-b3c2-07be4e58c554")
+	)
+	(wire
+		(pts
+			(xy 81.28 226.06) (xy 83.82 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1cbe94d-49c7-5648-a2a5-68b80c143a9e")
+	)
+	(global_label "CHECK_ENG"
+		(shape input)
+		(at 83.82 226.06 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8b2f566c-0247-5eec-b73a-bc7f380da308")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.82 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 144.78 30.48) (xy 147.32 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18e56c07-c026-5174-96c6-c77ba6182fc6")
+	)
+	(wire
+		(pts
+			(xy 147.32 30.48) (xy 147.32 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44313c2f-6dbb-5a5d-a3cf-d6d6ade4bbba")
+	)
+	(wire
+		(pts
+			(xy 81.28 30.48) (xy 134.62 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff4aec42-7903-5ac0-a800-85639dd4d00e")
+	)
+	(wire
+		(pts
+			(xy 144.78 40.64) (xy 147.32 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "878c7544-6110-595f-b41c-836a4242383f")
+	)
+	(wire
+		(pts
+			(xy 147.32 40.64) (xy 147.32 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51ad37f4-1690-5b6b-ad9c-611540d34207")
+	)
+	(wire
+		(pts
+			(xy 81.28 40.64) (xy 134.62 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4daf2e31-a0d1-59c5-9725-ba0fbe42b683")
+	)
+	(wire
+		(pts
+			(xy 144.78 50.8) (xy 147.32 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c66dd1c0-8c5d-5265-8c34-1a998ce2298a")
+	)
+	(wire
+		(pts
+			(xy 147.32 50.8) (xy 147.32 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a81190f1-49b8-5061-9082-009a43225559")
+	)
+	(wire
+		(pts
+			(xy 81.28 50.8) (xy 134.62 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e9b684d-b90c-5e2e-9ff5-8fdcf201062c")
+	)
+	(wire
+		(pts
+			(xy 81.28 60.96) (xy 114.3 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a01f834c-a3b0-5a69-b9db-2fbbfd54fedc")
+	)
+	(wire
+		(pts
+			(xy 114.3 60.96) (xy 114.3 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "338a317d-bac5-5775-8325-3b1a4a18df88")
+	)
+	(wire
+		(pts
+			(xy 144.78 60.96) (xy 147.32 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50739708-cadc-5ffa-bb4b-37ab41d3783c")
+	)
+	(wire
+		(pts
+			(xy 147.32 60.96) (xy 147.32 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d8a24ab-681e-5037-a21e-5f3e91bcfc8c")
+	)
+	(wire
+		(pts
+			(xy 114.3 60.96) (xy 134.62 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dec7bd9d-1e54-570a-aa19-ced364bce827")
+	)
+	(junction
+		(at 114.3 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a166d558-8147-5df9-bef3-c68bb76bb47e")
+	)
+	(wire
+		(pts
+			(xy 144.78 71.12) (xy 147.32 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9d71819-8646-5910-89aa-0f98ca2fa1c6")
+	)
+	(wire
+		(pts
+			(xy 147.32 71.12) (xy 147.32 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc8ff73d-3d00-5d78-aa8d-0c373083e47b")
+	)
+	(wire
+		(pts
+			(xy 114.3 71.12) (xy 134.62 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39ed45f9-a9d0-539a-9fca-9d066d68a1bb")
+	)
+	(junction
+		(at 114.3 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6da927d6-486a-5ecb-a434-8d00517d0c56")
+	)
+	(wire
+		(pts
+			(xy 144.78 81.28) (xy 147.32 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7859790c-931b-5708-a4c7-17da6feac2a7")
+	)
+	(wire
+		(pts
+			(xy 147.32 81.28) (xy 147.32 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80b0624b-b109-5223-98ab-89d026e9ed27")
+	)
+	(wire
+		(pts
+			(xy 114.3 81.28) (xy 134.62 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11635847-25fb-53c7-a8fb-c07c28bf142f")
+	)
+	(junction
+		(at 114.3 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d5b0ce4-388e-52db-a53f-510f01328f10")
+	)
+	(wire
+		(pts
+			(xy 144.78 91.44) (xy 147.32 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa8c24cc-c654-5659-8f22-1c37a2fbe84b")
+	)
+	(wire
+		(pts
+			(xy 147.32 91.44) (xy 147.32 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "413e12fd-1cfa-5273-a5b5-cbe7430daccd")
+	)
+	(wire
+		(pts
+			(xy 114.3 91.44) (xy 134.62 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69f5ae86-1005-5a81-ad14-01175fc11e04")
+	)
+	(junction
+		(at 114.3 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "286c1dc4-cf4b-5036-b2d2-3940e176f7b1")
+	)
+	(wire
+		(pts
+			(xy 144.78 101.6) (xy 147.32 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ea2062b-b4b3-5c9b-8a08-065da918c8f8")
+	)
+	(wire
+		(pts
+			(xy 147.32 101.6) (xy 147.32 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f66bdfb8-b7e6-5347-977f-1513ae8a1f50")
+	)
+	(wire
+		(pts
+			(xy 114.3 101.6) (xy 134.62 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a1938a4-4e0a-5245-bbee-7a76b879a019")
+	)
+	(wire
+		(pts
+			(xy 81.28 111.76) (xy 180.34 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6425302d-2a47-5332-8fd1-a3e839f35994")
+	)
+	(wire
+		(pts
+			(xy 180.34 111.76) (xy 185.42 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea4dcea5-e31c-5c0c-af31-747da065c5e7")
+	)
+	(wire
+		(pts
+			(xy 144.78 121.92) (xy 147.32 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b24f7fc4-caab-5603-b3fb-0577b56a03ad")
+	)
+	(wire
+		(pts
+			(xy 147.32 121.92) (xy 147.32 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f3dee52-e438-5892-b33f-5a648f25324c")
+	)
+	(wire
+		(pts
+			(xy 81.28 121.92) (xy 134.62 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faa7ee92-f543-5f25-9e9a-237a37e5bced")
+	)
+	(wire
+		(pts
+			(xy 81.28 132.08) (xy 180.34 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89fc6234-26ed-5cbe-8608-a66d259b9908")
+	)
+	(wire
+		(pts
+			(xy 180.34 132.08) (xy 185.42 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "676a79ff-655c-5545-b6c4-eb83d8c6b21f")
+	)
+	(wire
+		(pts
+			(xy 81.28 142.24) (xy 180.34 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7509566-d36f-59de-ae4a-d83c21db1d08")
+	)
+	(wire
+		(pts
+			(xy 180.34 142.24) (xy 180.34 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40fc71d6-ae67-59a8-a583-506b3217172b")
+	)
+	(wire
+		(pts
+			(xy 180.34 134.62) (xy 185.42 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ba0b2e3-505e-5edf-95a2-2948f3283747")
+	)
+	(junction
+		(at 180.34 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee260c85-bcfd-50f8-ac07-053cd3c2d18b")
+	)
+	(wire
+		(pts
+			(xy 180.34 142.24) (xy 180.34 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c67cdc8-5c9d-56c3-b329-4be805755fee")
+	)
+	(wire
+		(pts
+			(xy 180.34 160.02) (xy 185.42 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acc201f4-5c59-5148-a27a-614dc8255fdf")
+	)
+	(wire
+		(pts
+			(xy 81.28 152.4) (xy 100.33 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3df2781f-28cf-5f58-af89-57459b28deaa")
+	)
+	(wire
+		(pts
+			(xy 144.78 152.4) (xy 147.32 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31a6f713-2965-5a28-b9c9-26a3ba776907")
+	)
+	(wire
+		(pts
+			(xy 147.32 152.4) (xy 147.32 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ed28ae5-2bf7-5aae-a522-5445091c9327")
+	)
+	(wire
+		(pts
+			(xy 107.95 152.4) (xy 134.62 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7257cbee-bdd1-5ea6-a87e-54274fc8e861")
+	)
+	(label "CHARGE_LAMP"
+		(at 110.49 152.4 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f74de5a5-108c-552c-b58f-c45a3476f8a5")
+	)
+	(wire
+		(pts
+			(xy 81.28 162.56) (xy 180.34 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a408997-de4c-55eb-8691-6eea91d657ef")
+	)
+	(wire
+		(pts
+			(xy 180.34 162.56) (xy 185.42 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "792c97c4-d5be-5a5a-8607-d2046c501275")
+	)
+	(wire
+		(pts
+			(xy 144.78 172.72) (xy 147.32 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f340875a-c913-5bbb-85d1-3e2cbca6fa79")
+	)
+	(wire
+		(pts
+			(xy 147.32 172.72) (xy 147.32 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6956687f-c067-589c-81ed-47f1197c3aab")
+	)
+	(wire
+		(pts
+			(xy 81.28 172.72) (xy 134.62 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30cb445e-b267-5123-8b71-2f9f2eac159b")
+	)
+	(wire
+		(pts
+			(xy 81.28 182.88) (xy 134.62 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efae2561-73a3-5d78-9b29-abd7ac0dafe2")
+	)
+	(wire
+		(pts
+			(xy 144.78 182.88) (xy 147.32 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d51bf3b1-1c32-57f3-880a-03bd5b30dc5a")
+	)
+	(wire
+		(pts
+			(xy 147.32 182.88) (xy 147.32 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fb0b8a2-a1c8-5eab-bcfe-9f5ce0cad2ca")
+	)
+	(wire
+		(pts
+			(xy 81.28 193.04) (xy 147.32 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b23d1520-1428-5436-8309-0e4593f296fe")
+	)
+	(wire
+		(pts
+			(xy 81.28 203.2) (xy 180.34 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71e7cf2f-f161-55b7-8dfa-4c436023172d")
+	)
+	(wire
+		(pts
+			(xy 180.34 203.2) (xy 187.96 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d04b33a5-f3c0-58b2-b336-e94bc9ffc060")
+	)
+	(wire
+		(pts
+			(xy 81.28 213.36) (xy 180.34 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f18f6e1-a60f-58a4-82e3-636baf06920a")
+	)
+	(wire
+		(pts
+			(xy 180.34 213.36) (xy 180.34 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6da3cd92-7ef1-5766-989a-d981d61b67a2")
+	)
+	(wire
+		(pts
+			(xy 180.34 205.74) (xy 187.96 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a93a6633-5a80-5dc1-bc15-a45879f18d67")
+	)
+	(wire
+		(pts
+			(xy 144.78 223.52) (xy 147.32 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "341f45c4-affc-556a-8614-96f2f9467f01")
+	)
+	(wire
+		(pts
+			(xy 147.32 223.52) (xy 147.32 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "531b0c8b-211e-5097-8d3e-6e5922b73071")
+	)
+	(wire
+		(pts
+			(xy 81.28 223.52) (xy 134.62 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca624633-28f0-5568-a373-cd152ce12c14")
+	)
+	(wire
+		(pts
+			(xy 35.56 243.84) (xy 43.18 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec9147e4-433b-5090-b5f5-e2b341f7c8aa")
+	)
+	(wire
+		(pts
+			(xy 35.56 243.84) (xy 35.56 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3efa737d-d0d1-5d26-aaaa-2a270cfb64e9")
+	)
+	(wire
+		(pts
+			(xy 43.18 243.84) (xy 43.18 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3fac5b1-d6de-5852-9738-2d5fac812b9a")
+	)
+	(wire
+		(pts
+			(xy 55.88 243.84) (xy 63.5 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2871f41f-9d6d-5f87-bbd6-d4b580a46c4a")
+	)
+	(wire
+		(pts
+			(xy 55.88 243.84) (xy 55.88 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a4a8c52-6627-5eea-8b47-bffc4ecac72b")
+	)
+	(wire
+		(pts
+			(xy 63.5 243.84) (xy 63.5 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "539c1cd5-ff7b-573b-8b74-26442526706b")
+	)
+	(wire
+		(pts
+			(xy 43.18 45.72) (xy 48.26 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72bb5f68-e557-50d4-8477-7d73cf2af8c7")
+	)
+	(wire
+		(pts
+			(xy 48.26 45.72) (xy 48.26 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d10ebec1-61e3-5c0d-b96c-a1f58f86295f")
+	)
+	(wire
+		(pts
+			(xy 43.18 185.42) (xy 48.26 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ee2623c-2918-5e14-a19e-6c23f22bc184")
+	)
+	(wire
+		(pts
+			(xy 48.26 185.42) (xy 48.26 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99bc0216-f56d-5b4e-9c2c-c653287c6035")
+	)
+	(text "Global labels mark the meter signals for an expansion connector."
+		(exclude_from_sim no)
+		(at 81.28 24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "94696a19-6006-5487-8ca1-347d0fcb6d37")
+	)
+	(text "Friction-lock holes for 4.0 mm housing posts"
+		(exclude_from_sim no)
+		(at 251.46 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7cf52713-47cd-5d57-af93-b310474b7d44")
+	)
+	(symbol
+		(lib_id "kancil-meter:Conn_FPC_A")
+		(at 35.56 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "60adbc62-7f14-5aba-ba94-eb6e540f25c1")
+		(property "Reference" "J1"
+			(at 35.56 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Connector A"
+			(at 35.56 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:EdgeConn_FPC_16P_P3.0mm_A"
+			(at 35.56 49.53 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 49.53 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cluster connector A, 16 flex edge contacts, 3.0 mm pitch"
+			(at 35.56 49.53 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "103278cc-c915-5feb-849c-21b658a60323"))
+		(pin "2" (uuid "88936ae8-e49d-5750-9665-e2e48709851b"))
+		(pin "3" (uuid "04ea9d7b-e011-58e9-9cf3-8919c67f4500"))
+		(pin "4" (uuid "f6f23733-b638-537f-9913-08ea8c7c818a"))
+		(pin "5" (uuid "975d35df-847a-57e7-b5bb-0aefd6a53f80"))
+		(pin "6" (uuid "cd6b92a6-e9bd-59a7-8ea3-04668f1b2a76"))
+		(pin "7" (uuid "a9d233c7-a93b-5e50-b8b8-60fbec13172a"))
+		(pin "8" (uuid "e0a09f35-97e5-5c69-b460-2d5ada39beff"))
+		(pin "9" (uuid "dce82665-b58a-5dd6-9863-d6b975d2d4ec"))
+		(pin "10" (uuid "9bce567b-06f0-57f0-9b66-ecc1e7f9c725"))
+		(pin "11" (uuid "5295df75-508a-5d5d-bc3c-bf7b0f501842"))
+		(pin "12" (uuid "e959c124-2a22-509d-92a6-3c2f142b735a"))
+		(pin "13" (uuid "ebaab966-1019-5acb-aa49-e50a336eea1d"))
+		(pin "14" (uuid "5bf844e9-28a0-5c37-a066-ef0d58e2b887"))
+		(pin "15" (uuid "a5df6b01-8556-5b7b-b38f-3b74fcbc69ea"))
+		(pin "16" (uuid "e9c7670f-8139-50c8-b310-64f0a63349fc"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "J1") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Conn_FPC_B")
+		(at 35.56 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e2cacc6a-64da-57fe-a13d-0c984dc5c781")
+		(property "Reference" "J2"
+			(at 35.56 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Connector B"
+			(at 35.56 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:EdgeConn_FPC_10P_P3.0mm_B"
+			(at 35.56 173.99 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 173.99 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cluster connector B, 10 flex edge contacts, 3.0 mm pitch"
+			(at 35.56 173.99 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "4e0ca637-b72f-5e31-b8d1-5e418ea0533f"))
+		(pin "2" (uuid "bce83e98-3f00-501b-a494-f9cff34f37ae"))
+		(pin "3" (uuid "14760f08-702f-59c2-983d-add779c1f78c"))
+		(pin "4" (uuid "450ad63b-eee9-5970-9d6b-7bc7b13c0f55"))
+		(pin "5" (uuid "0e6c46a3-65fd-55e3-9dd5-35109580e66a"))
+		(pin "6" (uuid "e52b56de-2c85-5816-b6f7-779e47601b92"))
+		(pin "7" (uuid "56e0c8d5-f234-5f4c-a732-da19bd641c99"))
+		(pin "8" (uuid "06e47313-3356-502e-b63a-20ad83aad695"))
+		(pin "9" (uuid "5e0e813f-2d28-512f-b07c-7e41d06e4966"))
+		(pin "10" (uuid "e75b145c-4539-5fa2-8302-59086055a89e"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "J2") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Terminal_Tach")
+		(at 195.58 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9de206f5-40e1-5ba3-bfd6-c26ea192ecb8")
+		(property "Reference" "J5"
+			(at 195.58 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Tachometer"
+			(at 195.58 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:Terminal_Tach_3x_D4.5mm"
+			(at 195.58 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Tachometer stud terminals: GND, IGN-, IGN+"
+			(at 195.58 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2" (uuid "fdfddc18-b93f-5b48-88de-52152499d4f1"))
+		(pin "3" (uuid "8f04b6a7-d458-503e-bf83-13d097e247ff"))
+		(pin "1" (uuid "012adfad-a8ee-521f-8d3c-0319fadd92d5"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "J5") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Terminal_Gauge")
+		(at 195.58 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05c8e4be-2688-54b0-b8e2-0f18b17874b0")
+		(property "Reference" "J3"
+			(at 195.58 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuel gauge"
+			(at 195.58 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:Terminal_Gauge_3x_D3.0mm_P10.0mm"
+			(at 195.58 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Gauge stud terminals: IGN+, GND, sender"
+			(at 195.58 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3" (uuid "83381a49-b3d0-5ea2-82c6-2c0abe705ef6"))
+		(pin "2" (uuid "3dc96c25-6ee1-5e47-a290-f778fef64052"))
+		(pin "1" (uuid "108dfea1-979a-52b5-b587-a4603489ba5a"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "J3") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Terminal_Gauge")
+		(at 195.58 161.29 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4cee653c-0b99-5054-ad44-4b7171148c24")
+		(property "Reference" "J4"
+			(at 195.58 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Temp gauge"
+			(at 195.58 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:Terminal_Gauge_3x_D3.0mm_P10.0mm"
+			(at 195.58 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Gauge stud terminals: IGN+, GND, sender"
+			(at 195.58 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3" (uuid "21d071cc-a8c3-5d6a-9861-45461aa1b810"))
+		(pin "2" (uuid "b84624df-dddc-520d-9c26-20fc80477579"))
+		(pin "1" (uuid "ec8d7c1c-fe72-58aa-83ad-b04cabf2e03c"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "J4") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Terminal_Speed")
+		(at 195.58 204.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0001b6ea-35c1-5de1-984c-1ede26b12d8d")
+		(property "Reference" "J6"
+			(at 195.58 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Speedometer"
+			(at 195.58 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:Terminal_Speed_2x_D3.0mm_P17.0mm"
+			(at 195.58 204.47 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 204.47 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Speedometer terminals"
+			(at 195.58 204.47 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "c01ae083-3fdb-5bb7-a4a7-7f8676291195"))
+		(pin "2" (uuid "86492bc7-8ba3-5bff-b6af-4aa9d5f69fd6"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "J6") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:IGN+")
+		(at 208.28 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cda16ba4-c5e3-52fd-8550-7700560c6d36")
+		(property "Reference" "#PWR01"
+			(at 208.28 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IGN+"
+			(at 208.28 105.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 109.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 109.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"IGN+\", ignition-switched battery supply"
+			(at 208.28 109.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "ace5090b-b9e5-5b28-b025-4cafa2295aba"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR01") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 208.28 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f8659bb4-72fa-5540-8397-19279840ba76")
+		(property "Reference" "#PWR02"
+			(at 208.28 123.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 208.28 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "5feb5d66-8c25-5a82-aa25-e5f18840e0c6"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR02") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:IGN+")
+		(at 208.28 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d3c5413-7da0-5199-94e5-d881b1d27d90")
+		(property "Reference" "#PWR03"
+			(at 208.28 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IGN+"
+			(at 208.28 125.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"IGN+\", ignition-switched battery supply"
+			(at 208.28 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "1769c8bc-7030-5f8b-bebd-fde8ea134c5c"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR03") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:IGN+")
+		(at 208.28 160.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "139c486d-8d44-5814-baee-5e449afd05c4")
+		(property "Reference" "#PWR04"
+			(at 208.28 163.83 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IGN+"
+			(at 208.28 156.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"IGN+\", ignition-switched battery supply"
+			(at 208.28 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "70353054-5b83-5b8f-aa54-b66668bd412a"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR04") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Lamp")
+		(at 139.7 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "88489621-a798-58b7-b3b3-4cb50ad1b92d")
+		(property "Reference" "LA4"
+			(at 139.7 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TURN_R"
+			(at 139.7 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+			(at 139.7 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+			(at 139.7 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "0d0e6d31-520e-56df-ae13-f7e9d7dd813b"))
+		(pin "2" (uuid "9716dfae-3e6c-54b5-a66c-48947234352d"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "LA4") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "345df1b3-5318-5586-8b06-84f0bdf68e5f")
+		(property "Reference" "#PWR05"
+			(at 147.32 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.32 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 33.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 33.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 33.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "3e6523c6-dbe0-57dd-93a7-a10fec9c2d4b"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR05") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Lamp")
+		(at 139.7 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f1591844-9d5e-5814-800c-3213bda42017")
+		(property "Reference" "LA5"
+			(at 139.7 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BEAM"
+			(at 139.7 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+			(at 139.7 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+			(at 139.7 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "15b1c6a8-a0b0-59c1-beb7-6c37d8f36237"))
+		(pin "2" (uuid "58dc013f-39a0-559e-a2ec-bf28a31883e5"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "LA5") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b5350ea5-11a6-53ec-945c-37c3d2a264ff")
+		(property "Reference" "#PWR06"
+			(at 147.32 49.53 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.32 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "28380d2f-4eb5-55dd-b33a-6553e7d19e37"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR06") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Lamp")
+		(at 139.7 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78cb5c1a-97e6-55b9-bbe7-49a266aaf7ce")
+		(property "Reference" "LA6"
+			(at 139.7 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TURN_L"
+			(at 139.7 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+			(at 139.7 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+			(at 139.7 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "8b2d03f6-4011-52c2-a98a-612317e0b5fc"))
+		(pin "2" (uuid "18db5595-dd71-5610-b170-c27b7b55e8fd"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "LA6") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "52174d3f-458a-5543-be65-dcdb5bbaab47")
+		(property "Reference" "#PWR07"
+			(at 147.32 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.32 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 53.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 53.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 53.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "9574f4bf-56ff-57d9-a3b4-97f0f9b0a636"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR07") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Lamp")
+		(at 139.7 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bbd15efe-b02b-5474-aafc-8d50dd3a047e")
+		(property "Reference" "LA3"
+			(at 139.7 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ILL"
+			(at 139.7 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+			(at 139.7 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+			(at 139.7 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "467b28b2-7105-5f9c-bc26-24946ccdb63a"))
+		(pin "2" (uuid "7cb7b90f-e7b7-56eb-b9a3-64c10603c9ac"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "LA3") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "13c2691a-a8e7-54b9-a25d-06fa892480ed")
+		(property "Reference" "#PWR08"
+			(at 147.32 69.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.32 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "c6a55984-8fa8-51c2-a054-49d8c2105f4c"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR08") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Lamp")
+		(at 139.7 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bf8f5fdb-e0c1-5215-be0d-cc075e32fad3")
+		(property "Reference" "LA7"
+			(at 139.7 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ILL"
+			(at 139.7 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+			(at 139.7 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+			(at 139.7 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "ee80ddb0-b1cd-596b-a1de-3d4347404a90"))
+		(pin "2" (uuid "92186eac-e913-5228-8232-ca809b0d5b9b"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "LA7") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "10f051e2-cf57-5da4-9b79-bb09907739e6")
+		(property "Reference" "#PWR09"
+			(at 147.32 80.01 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.32 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "251cfe5b-c2d2-5983-8d70-7e9b6d63fdc9"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR09") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Lamp")
+		(at 139.7 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f45e8051-894c-5ebc-a7b8-a2258c18e4b6")
+		(property "Reference" "LA8"
+			(at 139.7 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ILL"
+			(at 139.7 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+			(at 139.7 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+			(at 139.7 81.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "fa764493-4bba-5416-9fb7-0cca6304a9f2"))
+		(pin "2" (uuid "0bb7a255-e9cd-5af1-8580-0024e8231ec5"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "LA8") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "08a06c05-ab14-5935-b52f-8529a7e7c997")
+		(property "Reference" "#PWR10"
+			(at 147.32 90.17 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.32 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 83.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 83.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 83.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "7093285b-c4ee-574a-adff-7d9b931b502d"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR10") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Lamp")
+		(at 139.7 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25198d93-530d-51c9-8310-6c3b6e81ee44")
+		(property "Reference" "LA9"
+			(at 139.7 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ILL"
+			(at 139.7 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+			(at 139.7 91.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 91.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+			(at 139.7 91.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "2bd522c3-962b-5a74-8583-7cc3f38fe089"))
+		(pin "2" (uuid "5387f791-8480-521d-8b06-f76f352ba4ce"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "LA9") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4cf3a5dc-d159-5fe3-8745-e82651b7d0e9")
+		(property "Reference" "#PWR11"
+			(at 147.32 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.32 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "0f77a3de-8ab4-59f7-95a3-7f1775e471fd"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR11") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Lamp")
+		(at 139.7 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "89c11939-4e18-58ec-ae56-3b08b9043314")
+		(property "Reference" "LA10"
+			(at 139.7 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ILL"
+			(at 139.7 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+			(at 139.7 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+			(at 139.7 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "08dcf646-4c72-5d4f-b8bd-45ef195e6e9e"))
+		(pin "2" (uuid "2b211eb5-38e5-51cb-99df-deada08d557e"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "LA10") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ecb8bf68-2c60-5f58-8fec-f804c2b99998")
+		(property "Reference" "#PWR12"
+			(at 147.32 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.32 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "4b2b335b-2dc3-5c60-8a5b-def22a325214"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR12") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Lamp")
+		(at 139.7 121.92 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5d6a8d9-3125-5679-8fc6-3904ed50b63f")
+		(property "Reference" "LA1"
+			(at 139.7 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OIL"
+			(at 139.7 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+			(at 139.7 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+			(at 139.7 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "7a5922d8-0b98-5e7e-8def-bf45c3f1fd14"))
+		(pin "2" (uuid "235c678a-2d85-5459-b57e-75711078c1eb"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "LA1") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:IGN+")
+		(at 147.32 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8600580c-fea7-51dc-bfd5-0a129e0fbca7")
+		(property "Reference" "#PWR13"
+			(at 147.32 123.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IGN+"
+			(at 147.32 115.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"IGN+\", ignition-switched battery supply"
+			(at 147.32 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "15803f41-9317-5ca1-8518-9f15174eaec3"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR13") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:D_Axial")
+		(at 104.14 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6380d2b7-efdb-5f34-a91f-778f3158beb6")
+		(property "Reference" "D1"
+			(at 104.14 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4007"
+			(at 104.14 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:D_DO-41_P15.24mm_Horizontal"
+			(at 104.14 152.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 152.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Rectifier diode, DO-41 axial (1N4004-1N4007)"
+			(at 104.14 152.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "3822e790-d2e4-584f-8d68-c16658ba229f"))
+		(pin "2" (uuid "20446c76-058e-5db8-a81b-b52234c9c534"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "D1") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Lamp")
+		(at 139.7 152.4 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e395f1ed-ab30-5795-b4f4-0065223e80a1")
+		(property "Reference" "LA2"
+			(at 139.7 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CHARGE"
+			(at 139.7 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+			(at 139.7 152.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 152.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+			(at 139.7 152.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "7fc6b53a-822d-59fa-a72d-01cbb5350d55"))
+		(pin "2" (uuid "2ed12a33-c4f4-5313-ad38-87e4120506bf"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "LA2") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:IGN+")
+		(at 147.32 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d95f5049-2227-56fa-8c1e-974d5596e89a")
+		(property "Reference" "#PWR14"
+			(at 147.32 153.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IGN+"
+			(at 147.32 146.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 149.86 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 149.86 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"IGN+\", ignition-switched battery supply"
+			(at 147.32 149.86 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "ab27c71f-a86e-5bcd-baba-c0b314a87a1d"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR14") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Lamp")
+		(at 139.7 172.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1f173cb7-53e8-59ef-bc13-8480ee83d77a")
+		(property "Reference" "LA11"
+			(at 139.7 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BRAKE"
+			(at 139.7 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+			(at 139.7 172.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 172.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+			(at 139.7 172.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "1a7b1733-3671-5cb2-acd0-4a8766797f5d"))
+		(pin "2" (uuid "b0c19cb5-e6be-5194-9241-4c8ab16c2566"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "LA11") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:IGN+")
+		(at 147.32 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa8a4942-4e73-5a34-894b-bdc7ba6d21be")
+		(property "Reference" "#PWR15"
+			(at 147.32 173.99 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IGN+"
+			(at 147.32 166.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 170.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 170.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"IGN+\", ignition-switched battery supply"
+			(at 147.32 170.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "ea141dbb-a5dc-5baa-b4a0-d0e69a984233"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR15") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Lamp")
+		(at 139.7 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e6277b1-16b9-57f0-a220-ecd727c3ef92")
+		(property "Reference" "LA12"
+			(at 139.7 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DOOR"
+			(at 139.7 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+			(at 139.7 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+			(at 139.7 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "671549a0-4a42-5404-bf5b-4509d15f8f0f"))
+		(pin "2" (uuid "15071c92-6f58-5f6a-a448-5509212692a5"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "LA12") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:Lamp")
+		(at 139.7 223.52 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d92adf03-c728-59a1-939a-4a0bed9f4a36")
+		(property "Reference" "LA13"
+			(at 139.7 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CHECK_ENG"
+			(at 139.7 227.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:BulbMount_B8.5D_Twist"
+			(at 139.7 223.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 223.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized indicator or illumination lamp in a twist-lock holder; pin 1 positive"
+			(at 139.7 223.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "33f735e0-a99e-58a7-b335-4a87637c894d"))
+		(pin "2" (uuid "2b62529b-80b6-5e80-b2ab-a7f4cea971d4"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "LA13") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:IGN+")
+		(at 147.32 220.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "299d6cad-36d9-5fa3-a61d-7e43310b84a7")
+		(property "Reference" "#PWR16"
+			(at 147.32 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IGN+"
+			(at 147.32 217.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 220.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 220.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"IGN+\", ignition-switched battery supply"
+			(at 147.32 220.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "4a9dff31-46e1-5285-98cf-d5c75c55f166"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR16") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:IGN+")
+		(at 35.56 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a6733f6-f321-50dd-9efc-34f8270df0d9")
+		(property "Reference" "#PWR17"
+			(at 35.56 245.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IGN+"
+			(at 35.56 237.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 241.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 241.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"IGN+\", ignition-switched battery supply"
+			(at 35.56 241.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "1eeb79d4-4428-58e7-97a0-b42931ba3f62"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR17") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 43.18 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e8ff518-da4f-5eb1-aecd-77504031b0b8")
+		(property "Reference" "#FLG18"
+			(at 43.18 239.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 43.18 237.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 241.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 241.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 43.18 241.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "ecd22dd6-ca71-5068-a22a-e943b454a1ec"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#FLG18") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 55.88 246.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a780156-cd3e-5222-b5b0-bb7a2b07dde9")
+		(property "Reference" "#PWR19"
+			(at 55.88 252.73 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 55.88 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 246.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 246.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 55.88 246.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "fae4c531-2216-56b9-90c9-81b1e14cd331"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR19") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 63.5 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "30d53e3e-014f-5cb8-81b3-2e0d68a1781e")
+		(property "Reference" "#FLG20"
+			(at 63.5 239.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 63.5 237.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 241.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 241.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 63.5 241.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "e3839b78-a078-557c-a80f-a227d3ddea74"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#FLG20") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:IGN+")
+		(at 48.26 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4ef12e28-815b-5723-b254-a40d98a246dc")
+		(property "Reference" "#PWR21"
+			(at 48.26 46.99 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IGN+"
+			(at 48.26 39.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"IGN+\", ignition-switched battery supply"
+			(at 48.26 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "fbf0bfd3-1fdd-598f-8758-40347e824326"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR21") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 48.26 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bf9b0767-0e65-5cec-9813-1eb1f565703c")
+		(property "Reference" "#PWR22"
+			(at 48.26 194.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 48.26 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 187.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 187.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 48.26 187.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1" (uuid "b2704e13-7069-5cd5-9aab-09bc3bc3b414"))
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "#PWR22") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:MountingHole")
+		(at 254 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4f1022c-4c25-5075-8b69-219d293b9379")
+		(property "Reference" "H1"
+			(at 256.54 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 256.54 46.99 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:MountingHole_Post4.0mm_Petal6"
+			(at 254 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting or locating hole"
+			(at 254 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "H1") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:MountingHole")
+		(at 271.78 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6136dda6-9385-5abf-bde6-a525f7439864")
+		(property "Reference" "H2"
+			(at 274.32 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 274.32 46.99 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:MountingHole_Post4.0mm_Petal6"
+			(at 271.78 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting or locating hole"
+			(at 271.78 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "H2") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:MountingHole")
+		(at 289.56 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1170b8c9-0826-5d0e-8296-1ab43895d616")
+		(property "Reference" "H3"
+			(at 292.1 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 292.1 46.99 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:MountingHole_Post4.0mm_Petal6"
+			(at 289.56 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 289.56 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting or locating hole"
+			(at 289.56 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "H3") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:MountingHole")
+		(at 307.34 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6962efc-c975-5ecd-a920-8f5f1f602c31")
+		(property "Reference" "H4"
+			(at 309.88 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 309.88 46.99 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:MountingHole_Post4.0mm_Petal6"
+			(at 307.34 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 307.34 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting or locating hole"
+			(at 307.34 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "H4") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:MountingHole")
+		(at 254 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e21e908d-bd6b-5daf-a1e6-ceac3fb621e2")
+		(property "Reference" "H5"
+			(at 256.54 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 256.54 57.15 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:MountingHole_Post4.0mm_Petal6"
+			(at 254 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting or locating hole"
+			(at 254 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "H5") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:MountingHole")
+		(at 271.78 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dd8fe3f6-500a-53e6-ad2a-1641a2abfd6d")
+		(property "Reference" "H6"
+			(at 274.32 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 274.32 57.15 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:MountingHole_Post4.0mm_Petal6"
+			(at 271.78 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting or locating hole"
+			(at 271.78 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "H6") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:MountingHole")
+		(at 289.56 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d88c32a3-7bb4-549c-bd7b-e9265ba311de")
+		(property "Reference" "H7"
+			(at 292.1 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 292.1 57.15 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:MountingHole_Post4.0mm_Petal6"
+			(at 289.56 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 289.56 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting or locating hole"
+			(at 289.56 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "H7") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:MountingHole")
+		(at 307.34 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d3030fd-8b71-5200-a274-2bc138e0d384")
+		(property "Reference" "H8"
+			(at 309.88 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 309.88 57.15 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:MountingHole_Post4.0mm_Petal6"
+			(at 307.34 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 307.34 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting or locating hole"
+			(at 307.34 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "H8") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:MountingHole")
+		(at 254 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "084f16a9-90db-510e-b1e5-d8c1de32eace")
+		(property "Reference" "H9"
+			(at 256.54 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 256.54 67.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:MountingHole_Post4.0mm_Petal6"
+			(at 254 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting or locating hole"
+			(at 254 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "H9") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:MountingHole")
+		(at 271.78 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d43502b-c23b-5ea5-8c50-71e362925f93")
+		(property "Reference" "H10"
+			(at 274.32 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 274.32 67.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:MountingHole_Post4.0mm_Petal6"
+			(at 271.78 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting or locating hole"
+			(at 271.78 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "H10") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:MountingHole")
+		(at 289.56 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35cd0140-98bb-5431-aa8f-b9b9ee2717e5")
+		(property "Reference" "H11"
+			(at 292.1 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 292.1 67.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:MountingHole_Post4.0mm_Petal6"
+			(at 289.56 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 289.56 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting or locating hole"
+			(at 289.56 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "H11") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "kancil-meter:MountingHole")
+		(at 307.34 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4889ac0-72ae-58e8-abee-8a435e9c5294")
+		(property "Reference" "H12"
+			(at 309.88 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 309.88 67.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kancil-meter:MountingHole_Post4.0mm_Petal6"
+			(at 307.34 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 307.34 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting or locating hole"
+			(at 307.34 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "kancil-meter-vdo-73230-e"
+				(path "/0238a120-8d29-49af-98c0-1a44134f9534" (reference "H12") (unit 1))
+			)
+		)
+	)
+	(sheet_instances
+		(path "/" (page "1"))
 	)
 	(embedded_fonts no)
 )

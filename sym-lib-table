@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "kancil-meter")(type "KiCad")(uri "${KIPRJMOD}/kancil-meter.kicad_sym")(options "")(descr "VDO 73230E project symbols"))
+)

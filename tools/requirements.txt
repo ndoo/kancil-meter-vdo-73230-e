@@ -1,0 +1,5 @@
+cairosvg
+numpy
+opencv-python
+pillow
+shapely

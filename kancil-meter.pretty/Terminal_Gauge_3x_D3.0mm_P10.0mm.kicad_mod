@@ -1,0 +1,210 @@
+(footprint "Terminal_Gauge_3x_D3.0mm_P10.0mm"
+	(version 20260206)
+	(generator "kancil-tools")
+	(layer "F.Cu")
+	(descr "Gauge stud terminals, 3 x 3.0 mm holes, 10.0 mm pitch, 8.0 mm contact rings; 1 IGN+, 2 GND, 3 sender")
+	(tags "terminal stud ring instrument cluster")
+	(property "Reference" "REF**"
+		(at 0 -6 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6e7238d3-8c19-52b9-aa2e-7e687392e82e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Terminal_Gauge_3x_D3.0mm_P10.0mm"
+		(at 0 6 0)
+		(layer "F.Fab")
+		(uuid "b09baeff-e4d8-5d79-87e1-c932d0bf9d1f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "58bcad1e-37df-5a1b-baa9-5a427960054c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Gauge stud terminals, 3 x 3.0 mm holes, 10.0 mm pitch, 8.0 mm contact rings; 1 IGN+, 2 GND, 3 sender"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "833da82a-a20e-55de-9d59-6b98d1b5be0f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr allow_soldermask_bridges)
+	(pad "" np_thru_hole circle
+		(at -10 0)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "4af462c6-e64e-56c1-ba84-77c1152dd90b")
+	)
+	(pad "1" smd custom
+		(at -7.125 0 0)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_circle
+				(center -2.875 0)
+				(end 0 0)
+				(width 2.25)
+				(fill no)
+			)
+		)
+		(uuid "f7ea0843-9e1f-5fcd-b3d5-efe017a49976")
+	)
+	(fp_circle
+		(center -10 0)
+		(end -6 0)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "b6e6ae50-b057-5032-aa27-17fe01f314c2")
+	)
+	(fp_circle
+		(center -10 0)
+		(end -5.5 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2911e2e9-2db8-520d-9c7c-cbafcbcd0fe5")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "056cd078-f252-5deb-89a1-f52671571dcc")
+	)
+	(pad "2" smd custom
+		(at 2.875 0 0)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_circle
+				(center -2.875 0)
+				(end 0 0)
+				(width 2.25)
+				(fill no)
+			)
+		)
+		(uuid "8c1fb6a2-2c08-5570-ad6f-1d81bca7d613")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4 0)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "1c387d4c-2907-537a-803a-60c6282ea32d")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4.5 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "87097cd6-10d0-5588-b4d0-0d49c55ac59f")
+	)
+	(pad "" np_thru_hole circle
+		(at 10 0)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d87be7dc-ceca-5250-8b11-02cf827e9466")
+	)
+	(pad "3" smd custom
+		(at 12.875 0 0)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_circle
+				(center -2.875 0)
+				(end 0 0)
+				(width 2.25)
+				(fill no)
+			)
+		)
+		(uuid "98e7580d-2d2b-57e6-a397-d1de8c8f4231")
+	)
+	(fp_circle
+		(center 10 0)
+		(end 14 0)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "2044014e-2a20-5ad4-b6b2-68f9bdb1c8a0")
+	)
+	(fp_circle
+		(center 10 0)
+		(end 14.5 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "602ee473-ae9c-5c88-9b71-0f157b490a7d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d983f409-652a-5fb7-a030-1b0dab6d3533")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
